@@ -24,7 +24,10 @@ The package requires `dcc-mcp-core>=0.20.54,<0.21.0`.
 3. Restart Roblox Studio and enable the `DCC-MCP Roblox Studio` plugin.
 4. Enable HTTP requests in Roblox Studio when the plugin prompts for access.
 
-The plugin opens the local bridge on port `9001` by default.
+The sidecar listens on `127.0.0.1:9001` by default. The Studio plugin connects
+to that WebSocket endpoint; it does not listen on the port. The bundled plugin
+uses port `9001`, so a different `--ws-port` also requires a plugin bundle
+configured for the same endpoint.
 
 ## Start the stdio server
 
@@ -61,7 +64,9 @@ Use the adapter's `roblox_list_studios` tool. A ready session reports its Studio
 ## Uninstall
 
 ```powershell
-python -m pip uninstall dcc-mcp-roblox-studio dcc-mcp-core
+python -m pip uninstall dcc-mcp-roblox-studio
 ```
 
 Remove the `DCC-MCP Roblox Studio` plugin from the Roblox Studio local Plugins folder if it is no longer needed.
+`dcc-mcp-core` may be shared with other adapters; remove it separately only if
+it is no longer needed by any other installation.
