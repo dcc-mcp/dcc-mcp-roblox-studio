@@ -50,7 +50,7 @@ Re-run the generator after changing the catalog.
 ## Install
 
 The package is published on PyPI as `dcc-mcp-roblox-studio`. It requires
-`dcc-mcp-core>=0.20.54,<0.21.0`.
+`dcc-mcp-core>=0.22.2,<0.23.0`.
 
 ```powershell
 python -m pip install dcc-mcp-roblox-studio
