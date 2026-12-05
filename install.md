@@ -15,7 +15,7 @@ This adapter connects an MCP client to a running Roblox Studio session through t
 python -m pip install --upgrade dcc-mcp-roblox-studio
 ```
 
-The package requires `dcc-mcp-core>=0.20.54,<0.21.0`.
+The package requires `dcc-mcp-core>=0.22.2,<0.23.0`.
 
 ## Install the Roblox Studio plugin
 
