@@ -49,8 +49,49 @@ Re-run the generator after changing the catalog.
 
 ## Install
 
-The package is published on PyPI as `dcc-mcp-roblox-studio`. It requires
-`dcc-mcp-core>=0.20.54,<0.21.0`.
+The DCC-MCP CLI is the standard installation and activation path. Install the
+official `dccmcp` executable from the
+[DCC-MCP CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli). Older
+installations may provide `dcc-mcp-cli` as a compatibility alias; use the same
+arguments with whichever name is available. Review the installer before
+running it, then confirm the executable:
+
+```powershell
+Invoke-WebRequest https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.ps1 -OutFile .\install-cli.ps1
+Get-Content -Raw .\install-cli.ps1
+& .\install-cli.ps1
+dccmcp --version
+```
+
+```sh
+curl -fL https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.sh -o install-cli.sh
+cat install-cli.sh
+sh ./install-cli.sh
+dccmcp --version
+```
+
+Use the CLI to build the adapter install plan, execute it, and confirm the live
+Studio registration:
+
+```sh
+dccmcp install --dcc-type roblox-studio --json
+dccmcp install --dcc-type roblox-studio --execute
+dccmcp list
+```
+
+If the published release catalog has not indexed the adapter yet, build and
+execute the plan with `--catalog` pointing to a verified catalog that contains
+`dcc-mcp-roblox-studio`. `dcc-mcp-core` remains the shared runtime contract. The
+standard CLI release ships a compatible core; standalone wheel users must keep
+`dcc-mcp-core>=0.22.2,<0.23.0`, which preserves the organization's Python 3.7
+compatibility guarantee through 2026-12-31.
+
+### Host-side supplement
+
+For a Python-only environment that does not use the shared CLI, the wheel is a
+host-side supplement. It installs the standalone adapter but does not register
+it in the CLI catalog. The package is published on PyPI as
+`dcc-mcp-roblox-studio`:
 
 ```powershell
 python -m pip install dcc-mcp-roblox-studio
