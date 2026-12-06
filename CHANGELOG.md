@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/dcc-mcp/dcc-mcp-roblox-studio/compare/v0.1.3...v0.1.4) (2026-12-06)
+
+
+### Bug Fixes
+
+* require dcc-mcp-core 0.22.2 and standardize the CLI install path ([#24](https://github.com/dcc-mcp/dcc-mcp-roblox-studio/issues/24)) ([d342496](https://github.com/dcc-mcp/dcc-mcp-roblox-studio/commit/d34249605257741d9c5abcf3cfaf22cad0e2a9aa))
+
 ## [0.1.3](https://github.com/dcc-mcp/dcc-mcp-roblox-studio/compare/v0.1.2...v0.1.3) (2026-11-26)
 
 
