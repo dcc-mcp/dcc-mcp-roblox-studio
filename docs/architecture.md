@@ -1,7 +1,7 @@
 # Architecture
 
 The adapter uses a local stdio MCP sidecar and a Studio plugin WebSocket. The
-published package targets the released `dcc-mcp-core` 0.20.x contract.
+published package targets the released `dcc-mcp-core` 0.22.x contract.
 
 ```text
 MCP client
