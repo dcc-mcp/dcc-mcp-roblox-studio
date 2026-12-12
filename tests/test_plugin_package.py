@@ -12,7 +12,8 @@ def test_plugin_model_is_valid_xml() -> None:
     model = ROOT / "plugin" / "RobloxStudioDccMcpPlugin.rbxmx"
     document = ElementTree.parse(model)
     assert document.getroot().tag == "roblox"
-    assert "DCC Buddy for Roblox Studio" in model.read_text(encoding="utf-8")
+    folder_name = document.findtext("./Item[@class='Folder']/Properties/string[@name='Name']")
+    assert folder_name == "DCC Buddy for Roblox Studio"
 
 
 def test_plugin_source_contains_typed_operations() -> None:
