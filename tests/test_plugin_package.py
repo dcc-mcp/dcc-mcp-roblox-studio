@@ -12,7 +12,7 @@ def test_plugin_model_is_valid_xml() -> None:
     model = ROOT / "plugin" / "RobloxStudioDccMcpPlugin.rbxmx"
     document = ElementTree.parse(model)
     assert document.getroot().tag == "roblox"
-    assert "DCC-MCP Roblox Studio" in model.read_text(encoding="utf-8")
+    assert "DCC Buddy for Roblox Studio" in model.read_text(encoding="utf-8")
 
 
 def test_plugin_source_contains_typed_operations() -> None:

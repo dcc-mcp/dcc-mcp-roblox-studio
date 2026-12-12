@@ -1,0 +1,31 @@
+{
+  "product": "DCC Buddy",
+  "host": "roblox-studio",
+  "source": "dcc-mcp/artwork",
+  "revision": "93d5f7b55ddb6877c1e3857d3e64252e6b17d667",
+  "version": "0.2.0-rc.1",
+  "manifest": "studio/adapters/manifest.json",
+  "manifestSha256": "29e3a18cd433cdf2c53e8a2fc39cbd134d61b2cbda1989c59490e35a804f4e74",
+  "assets": [
+    {
+      "path": "docs/assets/dcc-buddy-roblox-studio.svg",
+      "source": "studio/adapters/roblox-studio/lockup-light.svg",
+      "sha256": "879c90ab54327cbfe67a6db216de70a53db227e73df5a5a390cc58841cc01d5f"
+    },
+    {
+      "path": "docs/assets/dcc-buddy-roblox-studio-dark.svg",
+      "source": "studio/adapters/roblox-studio/lockup-dark.svg",
+      "sha256": "c6f12cc1b273dd9175f42bec74f2648b98e054d41f1c59820a7d694cda582bc3"
+    },
+    {
+      "path": "docs/assets/dcc-buddy-roblox-studio-icon.svg",
+      "source": "studio/adapters/roblox-studio/icon-light.svg",
+      "sha256": "9a1521204591ce3bc5e51ace6916f8d9456a9ca124940dd1d00a804bbee88674"
+    },
+    {
+      "path": "docs/assets/dcc-buddy-roblox-studio-icon-dark.svg",
+      "source": "studio/adapters/roblox-studio/icon-dark.svg",
+      "sha256": "d8a6dfe3f0302c32c0b28b969dc4eb4e937222be89723d3a715af298b0d44cd2"
+    }
+  ]
+}
