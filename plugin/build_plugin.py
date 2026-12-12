@@ -5,7 +5,6 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-
 ROOT_REFERENT = "RBX9A8E0F6D4B1C4C4DB1F9E1C4C0A8A6E1"
 SCRIPT_REFERENT = "RBX3F4D2A1C6B8E4F7E9A0C2D5B7E1F3A9C"
 SCRIPT_GUID = "{2C5D0AC9-4F8E-4CB5-9A8F-8E4A6F2D3C1B}"
@@ -24,7 +23,7 @@ def build_plugin(source_path: Path, output_path: Path) -> None:
   <External>nil</External>
   <Item class="Folder" referent="{ROOT_REFERENT}">
     <Properties>
-      <string name="Name">DCC-MCP Roblox Studio</string>
+      <string name="Name">DCC Buddy for Roblox Studio</string>
     </Properties>
     <Item class="Script" referent="{SCRIPT_REFERENT}">
       <Properties>

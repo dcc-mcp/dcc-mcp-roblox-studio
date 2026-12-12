@@ -1,7 +1,12 @@
 <!-- install-sop-version: 1 -->
 # Install dcc-mcp-roblox-studio
 
-This adapter connects an MCP client to a running Roblox Studio session through the DCC-MCP bridge plugin.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-roblox-studio-icon-dark.svg">
+  <img align="right" src="docs/assets/dcc-buddy-roblox-studio-icon.svg" width="32" height="32" alt="">
+</picture>
+
+This adapter connects an MCP client to a running Roblox Studio session through the DCC Buddy bridge plugin.
 
 ## Requirements
 
@@ -11,9 +16,9 @@ This adapter connects an MCP client to a running Roblox Studio session through t
 
 ## Install the adapter
 
-The DCC-MCP CLI is the standard installation and activation path. Install the
+The DCC Buddy CLI is the standard installation and activation path. Install the
 official `dccmcp` executable from the
-[DCC-MCP CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli). Older
+[DCC Buddy CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli). Older
 installations may provide `dcc-mcp-cli` as a compatibility alias; use the same
 arguments with whichever name is available. Review the installer before running
 it, then confirm the executable:
@@ -61,7 +66,7 @@ compatibility through 2026-12-31.
 
 1. Run `python plugin/build_plugin.py` from a source checkout, or use the packaged `RobloxStudioDccMcpPlugin.rbxmx` file.
 2. Copy `RobloxStudioDccMcpPlugin.rbxmx` into the Roblox Studio local Plugins folder.
-3. Restart Roblox Studio and enable the `DCC-MCP Roblox Studio` plugin.
+3. Restart Roblox Studio and enable the `DCC Buddy for Roblox Studio` plugin.
 4. Enable HTTP requests in Roblox Studio when the plugin prompts for access.
 
 The plugin opens the local bridge on port `9001` by default.
@@ -104,4 +109,4 @@ Use the adapter's `roblox_list_studios` tool. A ready session reports its Studio
 python -m pip uninstall dcc-mcp-roblox-studio dcc-mcp-core
 ```
 
-Remove the `DCC-MCP Roblox Studio` plugin from the Roblox Studio local Plugins folder if it is no longer needed.
+Remove the `DCC Buddy for Roblox Studio` plugin from the Roblox Studio local Plugins folder if it is no longer needed.
