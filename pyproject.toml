@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "dcc-mcp-roblox-studio"
 version = "0.1.4"
-description = "Roblox Studio adapter for the DCC Model Context Protocol ecosystem"
+description = "DCC Buddy for Roblox Studio — Inspect projects and edit instances through MCP"
 authors = [{ name = "Long Hao", email = "hal.long@outlook.com" }]
 readme = "README.md"
 license = { text = "MIT" }

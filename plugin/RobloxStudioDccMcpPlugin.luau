@@ -13,10 +13,10 @@ local RunService = game:GetService("RunService")
 local BRIDGE_URL = "ws://127.0.0.1:9001"
 local PLUGIN_VERSION = "0.1.4" -- x-release-please-version
 
-local toolbar = plugin:CreateToolbar("DCC-MCP")
+local toolbar = plugin:CreateToolbar("DCC Buddy")
 local toggleButton = toolbar:CreateButton(
 	"DccMcpRobloxStudio",
-	"Connect Roblox Studio to dcc-mcp",
+	"Connect Roblox Studio to DCC Buddy",
 	""
 )
 
@@ -427,7 +427,7 @@ local function applyMultiEdit(params)
 
 	local recording = ChangeHistoryService:TryBeginRecording(
 		"dcc_mcp_multi_edit",
-		"DCC-MCP Roblox Studio multi-edit"
+		"DCC Buddy for Roblox Studio multi-edit"
 	)
 	if not recording then
 		error("could not start a Studio change recording")
@@ -479,7 +479,7 @@ local function createInstance(params)
 			parent = parent:GetFullName(),
 		}
 	end
-	return withRecording("DCC-MCP Create Instance", function()
+	return withRecording("DCC Buddy Create Instance", function()
 		return createInstanceInternal(params)
 	end)
 end
@@ -503,7 +503,7 @@ local function modifyInstance(params)
 		validateProperties(instance, params.properties)
 		return {dry_run = true, valid = true, action = "modify", path = instance:GetFullName()}
 	end
-	return withRecording("DCC-MCP Modify Instance", function()
+	return withRecording("DCC Buddy Modify Instance", function()
 		return modifyInstanceInternal(params)
 	end)
 end
@@ -537,7 +537,7 @@ local function cloneInstance(params)
 			parent = parent:GetFullName(),
 		}
 	end
-	return withRecording("DCC-MCP Clone Instance", function()
+	return withRecording("DCC Buddy Clone Instance", function()
 		return cloneInstanceInternal(params)
 	end)
 end
@@ -567,7 +567,7 @@ local function moveInstance(params)
 			parent = parent:GetFullName(),
 		}
 	end
-	return withRecording("DCC-MCP Move Instance", function()
+	return withRecording("DCC Buddy Move Instance", function()
 		return moveInstanceInternal(params)
 	end)
 end
@@ -617,7 +617,7 @@ local function applySceneTransaction(params)
 	if params.dry_run then
 		return {dry_run = true, valid = true, action = "scene_transaction", count = #operations}
 	end
-	return withRecording("DCC-MCP Scene Transaction", function()
+	return withRecording("DCC Buddy Scene Transaction", function()
 		local results = {}
 		for index, operation in ipairs(operations) do
 			local operationType = operation.type
@@ -683,7 +683,7 @@ local handlers = {
 		if params.dry_run then
 			return {dry_run = true, valid = true, action = "delete", path = instance:GetFullName()}
 		end
-		return withRecording("DCC-MCP Delete Instance", function()
+		return withRecording("DCC Buddy Delete Instance", function()
 			local path = instance:GetFullName()
 			instance:Destroy()
 			return {deleted = path}
@@ -711,7 +711,7 @@ local handlers = {
 		return {paths = params.paths or {}, count = #instances}
 	end,
 	["roblox.insert_service"] = function(params)
-		return withRecording("DCC-MCP Insert Service", function()
+		return withRecording("DCC Buddy Insert Service", function()
 			local service = game:GetService(params.class_name)
 			return {class_name = service.ClassName, path = service:GetFullName()}
 		end)
@@ -745,7 +745,7 @@ local handlers = {
 					controller:Destroy()
 				end
 				if not ok then
-					warn("DCC-MCP play start error: " .. tostring(failure))
+					warn("DCC Buddy play start error: " .. tostring(failure))
 				end
 			end)
 			if autoStopAfter then
@@ -873,7 +873,7 @@ connect = function()
 	end)
 	client.MessageReceived:Connect(handleMessage)
 	client.Error:Connect(function(_, message)
-		warn("DCC-MCP Roblox bridge error: " .. tostring(message))
+		warn("DCC Buddy Roblox bridge error: " .. tostring(message))
 	end)
 	client.Closed:Connect(function()
 		client = nil

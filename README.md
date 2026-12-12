@@ -1,12 +1,19 @@
-# dcc-mcp-roblox-studio
+# DCC Buddy for Roblox Studio
 
-Roblox Studio adapter for the DCC-MCP ecosystem.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-roblox-studio-dark.svg">
+    <img src="docs/assets/dcc-buddy-roblox-studio.svg" alt="DCC Buddy for Roblox Studio" width="600">
+  </picture>
+</p>
+
+Roblox Studio adapter for the DCC Buddy ecosystem.
 
 This project is an integration layer for Roblox Studio. It is not an official
 Roblox product and it is not a replacement for Roblox Studio's built-in MCP
 server. The official server remains the source of truth for Roblox-owned
 capabilities. This adapter makes those capabilities available through the
-common DCC-MCP control plane, while adding DCC-MCP lifecycle, routing,
+common DCC Buddy control plane, while adding DCC Buddy lifecycle, routing,
 multi-instance metadata, auditability, and cross-DCC workflows.
 
 Use this adapter when Roblox Studio needs to participate in the same agent
@@ -29,14 +36,14 @@ Open Cloud, and Studio-side playtest automation.
 
 <!-- dcc-mcp-coverage-pointer:start -->
 <!-- Generated from dcc-mcp-catalog.yml by scripts/generate_adapter_pointer.py in dcc-mcp/dcc-mcp-core. Do not edit by hand. -->
-## Part of the DCC-MCP host matrix
+## Part of the DCC Buddy host matrix
 
 **dcc-mcp-roblox-studio** — Roblox Studio adapter with a Luau plugin, typed Studio
 operations, and instance-routed WebSocket bridge.
 
-It is one of **49 host adapters** in the DCC-MCP catalog. Every adapter speaks the same
-MCP protocol and builds on the same core runtime contract; each one exposes the tools
-its own host needs on top of that.
+It is one of **49 host adapters** in the DCC Buddy catalog. Every adapter speaks the
+same MCP protocol and builds on the same core runtime contract; each one exposes the
+tools its own host needs on top of that.
 
 - [All host adapters and install metadata](https://dcc-mcp.github.io/ecosystem)
 - [Host matrix on the core README](https://github.com/dcc-mcp/dcc-mcp-core#readme)
@@ -49,9 +56,9 @@ Re-run the generator after changing the catalog.
 
 ## Install
 
-The DCC-MCP CLI is the standard installation and activation path. Install the
+The DCC Buddy CLI is the standard installation and activation path. Install the
 official `dccmcp` executable from the
-[DCC-MCP CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli). Older
+[DCC Buddy CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli). Older
 installations may provide `dcc-mcp-cli` as a compatibility alias; use the same
 arguments with whichever name is available. Review the installer before
 running it, then confirm the executable:
@@ -155,7 +162,7 @@ Call `roblox_list_studios` first when several Studio sessions are running.
 Pass its `studio_id` to subsequent native tools. Official compatibility tools
 use the `studio_id` contract defined by the installed official server.
 
-## Native DCC-MCP tools
+## Native DCC Buddy tools
 
 - `roblox_list_studios`
 - `roblox_get_official_mcp_status`
@@ -186,7 +193,7 @@ use the `studio_id` contract defined by the installed official server.
 
 All native write operations use typed parameters and an undo recording where
 Roblox Studio exposes `ChangeHistoryService`. Arbitrary Luau execution and
-native UI input stay on the official compatibility route or the DCC-MCP
+native UI input stay on the official compatibility route or the DCC Buddy
 `ui-control` skill when those capabilities are required.
 
 The adapter also exposes the core Skills entry points `search`, `describe`,
@@ -222,21 +229,21 @@ To point the adapter at a non-default launcher, set
 
 ## Product boundary
 
-This project is an independent compatibility layer for the DCC-MCP ecosystem.
+This project is an independent compatibility layer for the DCC Buddy ecosystem.
 It is not an official Roblox product and it is not a replacement for Roblox
 Studio's built-in MCP server. Roblox's server remains authoritative for
 Roblox-owned behavior and Studio features.
 
 Use Roblox Studio's built-in MCP server for the official Roblox experience and
 the newest Studio-owned capability directly. Use this adapter when Roblox
-Studio should participate in a DCC-MCP fleet with shared discovery, routing,
+Studio should participate in a DCC Buddy fleet with shared discovery, routing,
 lifecycle control, structured bridge metadata, auditability, and the same
 operational workflow as other DCC hosts. The official server remains available
 through `roblox_official__*`, so the two routes can be used together in one
 agent workflow.
 
 The adapter is especially valuable when an agent must coordinate Roblox Studio
-with Maya, Blender, Houdini, Photoshop, or another DCC. One DCC-MCP discovery
+with Maya, Blender, Houdini, Photoshop, or another DCC. One DCC Buddy discovery
 and call contract can select the right Studio instance, invoke native typed
 tools, forward newly exposed official tools, and preserve the same gateway and
 operational model across the fleet. That combined capability is the reason to
@@ -279,7 +286,7 @@ package remains available as a compact smoke fixture.
 
 ## Standalone official route
 
-Roblox Studio also provides an official local stdio MCP server. The DCC-MCP
+Roblox Studio also provides an official local stdio MCP server. The DCC Buddy
 translator can expose it through the gateway:
 
 ```powershell
@@ -304,7 +311,7 @@ python -m build
 
 See [architecture](docs/architecture.md) and the [live smoke test](docs/live-smoke.md).
 See the [capability matrix](docs/capability-matrix.md) for the native, official,
-and shared DCC-MCP coverage boundaries. The [capability roadmap](docs/roadmap.md)
+and shared DCC Buddy coverage boundaries. The [capability roadmap](docs/roadmap.md)
 lists the next safety and workflow improvements.
 
 ## License
