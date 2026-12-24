@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.5](https://github.com/dcc-mcp/dcc-mcp-roblox-studio/compare/v0.1.4...v0.1.5) (2026-12-24)
+
+
+### Features
+
+* refresh DCC Buddy branding for Roblox Studio ([35decb8](https://github.com/dcc-mcp/dcc-mcp-roblox-studio/commit/35decb85e9b598d1db98968819380f2287411a84))
+* refresh DCC Buddy branding for Roblox Studio ([8b6dc83](https://github.com/dcc-mcp/dcc-mcp-roblox-studio/commit/8b6dc83efc0ebfb13951f09a703cb1ee6d4023d0))
+
+
+### Documentation
+
+* clarify Roblox bridge and uninstall ([#20](https://github.com/dcc-mcp/dcc-mcp-roblox-studio/issues/20)) ([c438845](https://github.com/dcc-mcp/dcc-mcp-roblox-studio/commit/c438845cbc12e906c58eb3f3286b0771f6d43219))
+* refresh the generated DCC Buddy host matrix pointer ([#27](https://github.com/dcc-mcp/dcc-mcp-roblox-studio/issues/27)) ([a21b9b6](https://github.com/dcc-mcp/dcc-mcp-roblox-studio/commit/a21b9b634b074f5ed37c8f9fc3d10393fa8300c1))
+
 ## [0.1.4](https://github.com/dcc-mcp/dcc-mcp-roblox-studio/compare/v0.1.3...v0.1.4) (2026-12-06)
 
 
